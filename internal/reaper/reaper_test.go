@@ -14,9 +14,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/behaviorengineering/processconcierge/internal/proctest"
-	"github.com/behaviorengineering/processconcierge/pkg/procerr"
-	"github.com/behaviorengineering/processconcierge/pkg/slots"
+	"github.com/xynova-engineering/processconcierge/internal/proctest"
+	"github.com/xynova-engineering/processconcierge/pkg/procerr"
+	"github.com/xynova-engineering/processconcierge/pkg/slots"
 )
 
 func TestMain(m *testing.M) {

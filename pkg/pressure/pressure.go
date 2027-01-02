@@ -14,7 +14,7 @@ import (
 	"go.opentelemetry.io/otel"
 	"go.opentelemetry.io/otel/attribute"
 
-	"github.com/behaviorengineering/processconcierge/pkg/procerr"
+	"github.com/xynova-engineering/processconcierge/pkg/procerr"
 )
 
 // Level is how short of memory the machine is.
@@ -69,7 +69,7 @@ const (
 	AvailableCritical = 5.0
 )
 
-var tracer = otel.Tracer("github.com/behaviorengineering/processconcierge/pkg/pressure")
+var tracer = otel.Tracer("github.com/xynova-engineering/processconcierge/pkg/pressure")
 
 // Read looks at the machine's memory once.
 func Read(ctx context.Context) (Reading, error) {

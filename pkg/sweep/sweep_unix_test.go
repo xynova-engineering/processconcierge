@@ -15,7 +15,7 @@ import (
 
 	"github.com/shirou/gopsutil/v4/process"
 
-	"github.com/behaviorengineering/processconcierge/pkg/proc"
+	"github.com/xynova-engineering/processconcierge/pkg/proc"
 )
 
 func sleeper(t *testing.T) *proc.Process {

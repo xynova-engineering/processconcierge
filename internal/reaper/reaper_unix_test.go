@@ -12,7 +12,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/behaviorengineering/processconcierge/internal/proctest"
+	"github.com/xynova-engineering/processconcierge/internal/proctest"
 )
 
 func TestASecondStopRequestSkipsTheGracePeriod(t *testing.T) {

@@ -22,13 +22,13 @@ import (
 	"go.opentelemetry.io/otel/attribute"
 	"go.opentelemetry.io/otel/trace"
 
-	"github.com/behaviorengineering/processconcierge/pkg/proc"
-	"github.com/behaviorengineering/processconcierge/pkg/procerr"
-	"github.com/behaviorengineering/processconcierge/pkg/slots"
-	"github.com/behaviorengineering/processconcierge/pkg/sweep"
+	"github.com/xynova-engineering/processconcierge/pkg/proc"
+	"github.com/xynova-engineering/processconcierge/pkg/procerr"
+	"github.com/xynova-engineering/processconcierge/pkg/slots"
+	"github.com/xynova-engineering/processconcierge/pkg/sweep"
 )
 
-var tracer = otel.Tracer("github.com/behaviorengineering/processconcierge/internal/reaper")
+var tracer = otel.Tracer("github.com/xynova-engineering/processconcierge/internal/reaper")
 
 // Exit codes the reaper uses for itself; otherwise it exits with the child's.
 const (

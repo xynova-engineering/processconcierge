@@ -20,14 +20,14 @@ import (
 	"go.opentelemetry.io/otel/codes"
 	"go.opentelemetry.io/otel/trace"
 
-	"github.com/behaviorengineering/processconcierge/pkg/pressure"
-	"github.com/behaviorengineering/processconcierge/pkg/procerr"
+	"github.com/xynova-engineering/processconcierge/pkg/pressure"
+	"github.com/xynova-engineering/processconcierge/pkg/procerr"
 )
 
 // DefaultPoll is how often Take looks again while every slot is held.
 const DefaultPoll = 250 * time.Millisecond
 
-var tracer = otel.Tracer("github.com/behaviorengineering/processconcierge/pkg/slots")
+var tracer = otel.Tracer("github.com/xynova-engineering/processconcierge/pkg/slots")
 
 // Config is a set of slots shared through a folder. Every program using the folder must agree on Count; slot files
 // past a program's Count are never taken by it.

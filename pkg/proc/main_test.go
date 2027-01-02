@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/behaviorengineering/processconcierge/internal/proctest"
+	"github.com/xynova-engineering/processconcierge/internal/proctest"
 )
 
 // goParentEnv makes the test binary play a Go parent that starts a spawning helper under the reaper named in

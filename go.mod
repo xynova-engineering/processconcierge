@@ -1,4 +1,4 @@
-module github.com/behaviorengineering/processconcierge
+module github.com/xynova-engineering/processconcierge
 
 go 1.27.0
 

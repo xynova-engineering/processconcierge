@@ -12,8 +12,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/behaviorengineering/processconcierge/internal/proctest"
-	"github.com/behaviorengineering/processconcierge/pkg/procerr"
+	"github.com/xynova-engineering/processconcierge/internal/proctest"
+	"github.com/xynova-engineering/processconcierge/pkg/procerr"
 )
 
 func start(t *testing.T, script string, grace time.Duration) *Process {
