@@ -19,11 +19,11 @@ import (
 
 	"github.com/behaviorengineering/olly/pkg/olly"
 
-	"github.com/behaviorengineering/processconcierge/internal/reaper"
-	"github.com/behaviorengineering/processconcierge/pkg/pressure"
-	"github.com/behaviorengineering/processconcierge/pkg/proc"
-	"github.com/behaviorengineering/processconcierge/pkg/slots"
-	"github.com/behaviorengineering/processconcierge/pkg/sweep"
+	"github.com/xynova-engineering/processconcierge/internal/reaper"
+	"github.com/xynova-engineering/processconcierge/pkg/pressure"
+	"github.com/xynova-engineering/processconcierge/pkg/proc"
+	"github.com/xynova-engineering/processconcierge/pkg/slots"
+	"github.com/xynova-engineering/processconcierge/pkg/sweep"
 )
 
 // Exit codes the command uses for itself; run otherwise exits with its child's code.

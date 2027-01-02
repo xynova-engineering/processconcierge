@@ -7,7 +7,7 @@ import (
 	"runtime/debug"
 	"strings"
 
-	"github.com/behaviorengineering/processconcierge/internal/cli"
+	"github.com/xynova-engineering/processconcierge/internal/cli"
 )
 
 // version is set by GoReleaser with -ldflags "-X main.version=...". A plain go install applies no ldflags, so

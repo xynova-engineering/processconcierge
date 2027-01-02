@@ -28,7 +28,7 @@ A child that moves itself into a new process group escapes a group stop on macOS
 
 Download the archive for your platform from the [releases](https://github.com/xynova-engineering/processconcierge/releases): macOS, Linux and Windows, each on amd64 and arm64, with a `checksums.txt`. An app such as Totem ships the binary for each platform it runs on.
 
-`go install github.com/behaviorengineering/processconcierge/cmd/processconcierge@latest` also works; its `version` reports the module version.
+`go install github.com/xynova-engineering/processconcierge/cmd/processconcierge@latest` also works; its `version` reports the module version.
 
 ## The reaper, for a parent that is not Go
 

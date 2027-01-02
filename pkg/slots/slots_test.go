@@ -10,8 +10,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/behaviorengineering/processconcierge/pkg/pressure"
-	"github.com/behaviorengineering/processconcierge/pkg/procerr"
+	"github.com/xynova-engineering/processconcierge/pkg/pressure"
+	"github.com/xynova-engineering/processconcierge/pkg/procerr"
 )
 
 // holderEnv makes the test binary hold one slot in the folder it names, print "held", and wait to be killed, so a

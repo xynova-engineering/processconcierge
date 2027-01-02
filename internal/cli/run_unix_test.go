@@ -13,7 +13,7 @@ import (
 	"syscall"
 	"testing"
 
-	"github.com/behaviorengineering/processconcierge/internal/proctest"
+	"github.com/xynova-engineering/processconcierge/internal/proctest"
 )
 
 func startReaper(t *testing.T, script string, extra ...string) (*exec.Cmd, *os.File) {

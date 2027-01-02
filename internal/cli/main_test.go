@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/behaviorengineering/processconcierge/internal/proctest"
+	"github.com/xynova-engineering/processconcierge/internal/proctest"
 )
 
 // binary is the processconcierge command, built once for these tests, so each test drives it as its owner would.

@@ -20,11 +20,11 @@ import (
 	"go.opentelemetry.io/otel"
 	"go.opentelemetry.io/otel/attribute"
 
-	"github.com/behaviorengineering/processconcierge/pkg/proc"
-	"github.com/behaviorengineering/processconcierge/pkg/procerr"
+	"github.com/xynova-engineering/processconcierge/pkg/proc"
+	"github.com/xynova-engineering/processconcierge/pkg/procerr"
 )
 
-var tracer = otel.Tracer("github.com/behaviorengineering/processconcierge/pkg/sweep")
+var tracer = otel.Tracer("github.com/xynova-engineering/processconcierge/pkg/sweep")
 
 // Entry is one supervised child.
 type Entry struct {

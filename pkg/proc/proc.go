@@ -22,10 +22,10 @@ import (
 	"go.opentelemetry.io/otel/codes"
 	"go.opentelemetry.io/otel/trace"
 
-	"github.com/behaviorengineering/processconcierge/pkg/procerr"
+	"github.com/xynova-engineering/processconcierge/pkg/procerr"
 )
 
-var tracer = otel.Tracer("github.com/behaviorengineering/processconcierge/pkg/proc")
+var tracer = otel.Tracer("github.com/xynova-engineering/processconcierge/pkg/proc")
 
 // fail marks a span as failed and hands the error back.
 func fail(span trace.Span, err error) error {

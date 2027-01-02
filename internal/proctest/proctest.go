@@ -140,7 +140,7 @@ func BuildCommand(dir string) (string, error) {
 	if runtime.GOOS == "windows" {
 		binary += ".exe"
 	}
-	build := exec.Command("go", "build", "-o", binary, "github.com/behaviorengineering/processconcierge/cmd/processconcierge") //nolint:gosec // G204: builds this module's own command.
+	build := exec.Command("go", "build", "-o", binary, "github.com/xynova-engineering/processconcierge/cmd/processconcierge") //nolint:gosec // G204: builds this module's own command.
 	build.Stderr = os.Stderr
 	return binary, build.Run()
 }

@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/behaviorengineering/processconcierge/internal/proctest"
+	"github.com/xynova-engineering/processconcierge/internal/proctest"
 )
 
 func helper(t *testing.T, mode string) (*Process, string) {
